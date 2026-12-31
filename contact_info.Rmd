@@ -1,10 +1,6 @@
 ---
 title: "Contact Information"
-knit: (function(input_file, encoding) {
-  out_dir <- 'docs';
-  rmarkdown::render(input_file,
- encoding=encoding,
- output_file=file.path(dirname(input_file), out_dir, 'contact_info.html'))})
+knit: (function(input_file, encoding) { source(file.path(dirname(input_file), 'knit_page.R')); knit_page(input_file, encoding, 'contact_info.html') })
 output:
   html_document:
     df_print: paged
