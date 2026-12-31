@@ -35,3 +35,5 @@ output:
   html_document:
     theme: journal
     css: styles.css
+    self_contained: false
+    lib_dir: docs/site_libs

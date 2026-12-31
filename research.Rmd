@@ -1,7 +1,14 @@
 ---
 title: ""
+pagetitle: "Research | Weiliang Tan"
+header-includes:
+  - '<link rel="canonical" href="https://weiliangtan.com/research.html" />'
 knit: (function(input_file, encoding) {
   out_dir <- 'docs';
+  page_text <- readLines(input_file, warn=FALSE);
+  assets <- list.files(dirname(input_file), '[.](png|jpe?g|gif|svg|css)$', ignore.case=TRUE);
+  used <- Filter(function(f) any(grepl(f, page_text, fixed=TRUE)), assets);
+  file.copy(file.path(dirname(input_file), used), file.path(dirname(input_file), out_dir), overwrite=TRUE);
   rmarkdown::render(input_file,
  encoding=encoding,
  output_file=file.path(dirname(input_file), out_dir, 'research.html'))})
@@ -18,7 +25,7 @@ output:
 
 <left class="flex-container">
 <left> <img src="geo_innovation_pic.png" style="width:100%"> </left>
-<right> <span style="font-size:22px"><a href="Weiliang_Tan_SDTC.pdf" target="_blank">**Directed Innovation across Space**</a></font>
+<right> <span style="font-size:22px">**Directed Innovation across Space**</font>
 <br><br> <span style="font-size:18px"> **Research Question**: How does the geography of innovation respond to changes in economic fundamentals, and what are the consequences for aggregate growth and welfare?
 <br><br> **Methodological Contributions**:<br /> 
 (1) Introduce endogenous, directed, and microfounded innovation in a<br />dynamic spatial model;<br />

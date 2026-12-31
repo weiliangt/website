@@ -1,7 +1,14 @@
 ---
 title: ""
+pagetitle: "Teaching | Weiliang Tan"
+header-includes:
+  - '<link rel="canonical" href="https://weiliangtan.com/teaching.html" />'
 knit: (function(input_file, encoding) {
   out_dir <- 'docs';
+  page_text <- readLines(input_file, warn=FALSE);
+  assets <- list.files(dirname(input_file), '[.](png|jpe?g|gif|svg|css)$', ignore.case=TRUE);
+  used <- Filter(function(f) any(grepl(f, page_text, fixed=TRUE)), assets);
+  file.copy(file.path(dirname(input_file), used), file.path(dirname(input_file), out_dir), overwrite=TRUE);
   rmarkdown::render(input_file,
  encoding=encoding,
  output_file=file.path(dirname(input_file), out_dir, 'teaching.html'))})
