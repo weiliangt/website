@@ -13,27 +13,33 @@ output:
 
 <left>
 
-# Current Teaching and RA Opportunities
+# Current Teaching
 
 <!-- My teaching statement and evaluations are available on request.
 My teaching statement can be found <a href="Weiliang_Tan_Teaching_Statement.pdf" target="_blank">**here**</a></font> and my teaching evaluations are available on request. 
 <br><br> -->
 
 I benefited from the multidisciplinary undergraduate education at Yale-NUS College, Singapore's first liberal arts college. 
-I look forward to teaching various economics courses in a liberal arts setting at Claremont McKenna College (CMC).
+I care deeply about teaching in a liberal arts setting at Claremont McKenna College (CMC), and enjoy developing course innovations that connect to my research.
 
-In **Fall 2026**, I am teaching three sections of **ECON120 Statistics**. 
-<br> In **Spring 2027**, I will teach one section of **International and Spatial Economics**.
+In **Fall 2026**, I taught three sections of **ECON120 Statistics**. I introduced a new module on the probabilistic theory of demand and supply in the undergraduate econ-statistics curriculum. 
+
+In **Spring 2027**, I will teach one section of **ECON124 Spatial Economics**. I was selected for the CMC Faculty Fellows Program for AY2026-27, through which I am working with historian [Lily Geismer](https://www.cmc.edu/academic/faculty/profile/lily-geismer) to pair historical sources with topics in spatial economics. This will help students understand the places behind the data, and see what economic models capture and what they leave out.
 <br><br>
+
+
+# Research Assistants and Student Mentoring
 
 I am grateful for research assistant support from the Lowe Institute of Political Economy and the Financial Economics Institute at CMC. 
 My RAs help process and visualize different types of spatial and network data, 
-</br> and micro data on innovation, entrepreneurship, and science. 
+</br> and micro data on innovation and entrepreneurship.
 I have worked with the following RAs: 
 <ul> <li> Trung Nguyen, MA Finance '26, Consultant at Oliver Wyman
+<li> Brandon Kung, Econ '27, Incoming Predoc at Brookings Institution
 <li> Leo Furr, Econ '27
-<li> Rohan Mathew, History '27
+<li> Rohan Mathew, Econ-History Dual '27
 <li> Kevin Wang, Econ '27
+<li> Tessa Bartlett, Econ '29
 </ul>
 
 CMC students interested in RA opportunities or seeking potential thesis supervision, please email me to set up an appointment.
@@ -45,8 +51,6 @@ My teaching interests at the undergraduate and graduate levels include:
 <ul> <li> International and Spatial Economics; Urban Economics
      <li> Macroeconomics (Growth and Innovation)
      <li> Innovation and Entrepreneurship
-     <li> Environmental and Resource Economics
-     <li> Applied Microeconomics
 </ul>
 
 ### International and Spatial Economics

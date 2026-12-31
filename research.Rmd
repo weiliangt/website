@@ -27,18 +27,10 @@ output:
 
 <br />
 <left class="flex-container">
-<left> <img src="changing_geo_inno.png" style="width:100%"> </left>
-<!--  <right> <span style="font-size:22px"><a href="Weiliang_Tan_GeoInno.pdf" target="_blank">**The Changing Geography of American Innovation**</a></font> -->
-<right> <span style="font-size:22px">**The Changing Geography of American Innovation**</font>
-<br><br><br> <span style="font-size:18px"> **Research Question**: How has the geography of U.S. innovation changed over time and what are the main drivers of this trend?
-
-<br />
-<left class="flex-container">
 <left> <img src="ssp245_temp_hist.png" style="width:100%"> </left>
 <right> <span style="font-size:22px"><a href="https://osf.io/preprints/socarxiv/usghb" target="_blank">**The Economic Effects of Climate Change in<br>Dynamic Spatial Equilibrium**</a></font>
 <br /> (joint with Ivan Rudik, Gary Lyn, Ariel Ortiz-Bobea)   
-<br /> <span style="font-size:18px"> <em>**R&R, Journal of Political Economy: Macroeconomics**</em>  
-<br /> **Research Question**: What are the welfare effects of general equilibrium adaptation via trade and migration in response to climate change?  
+<br /> <span style="font-size:18px"> **Research Question**: What are the welfare effects of general equilibrium adaptation via trade and migration in response to climate change?  
 <br /> **Methodological Contributions**:<br /> 
 (1) Model-consistent estimating equations to identify climate impacts on productivity and amenities from temperature shocks; <br />
 (2) Quantitative decomposition of general equilibrium adaptation channels (trade, migration, industry switching) to shocks in fundamentals in a <br> dynamic spatial model
