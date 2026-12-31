@@ -19,7 +19,7 @@ navbar:
 #          href: phd.html
   right:
     - icon: fa-envelope fa-lg
-      href: mailto:wt289@cornell.edu
+      href: mailto:weiliang.tan@cmc.edu
       # contact_info.html
     - icon: fa-google fa-lg
       href: https://scholar.google.com/citations?hl=en&user=Q0qWe3UAAAAJ  
